@@ -11,8 +11,8 @@ Part of [EasyQuery samples for ASP.NET Web Forms (.NET Framework)](../README.md)
 | Host | .NET Framework 4.6.1 |
 | UI | ASP.NET Web Forms |
 | Language | Visual Basic |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.AspNet4`, `Korzh.EasyQuery.EntityFramework6`, `Korzh.EasyQuery.SqlServerGate` |
-| EasyData | 1.6.0 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.AspNet4`, `Korzh.EasyQuery.EntityFramework6`, `Korzh.EasyQuery.SqlServerGate` |
+| EasyData | 1.7.2 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
 | Database | SQL Server Express LocalDB |
 
 ## Prerequisites
